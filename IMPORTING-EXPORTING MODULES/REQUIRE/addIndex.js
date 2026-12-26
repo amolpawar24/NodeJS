@@ -1,5 +1,5 @@
 
-const MyModule = require("../EXPORT [ . ]/add");
+const MyModule = require("../EXPORTS [ . ]/add");
 
 console.log("add :",MyModule.add(5, 5));
 //* Here it returns the undefined because the sayHello function does not return anything
