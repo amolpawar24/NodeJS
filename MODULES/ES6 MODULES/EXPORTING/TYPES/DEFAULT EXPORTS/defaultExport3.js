@@ -1,5 +1,5 @@
 //! You Cannot Add Multiple Default Export in the File. 
-export default function Fun1 = () => {
+export default function Fun1() {
     console.log("Function 1 Called");
     
 }
