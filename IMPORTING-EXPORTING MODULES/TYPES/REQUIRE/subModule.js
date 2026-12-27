@@ -1,5 +1,5 @@
 
-const subModule = require("../../MODULE.EXPORTS/sub");
+const subModule = require("../MODULE.EXPORTS/sub");
 
 console.log("sub :",subModule(5, 3));
 //* Here we are directly exporting a function in sub.js,
